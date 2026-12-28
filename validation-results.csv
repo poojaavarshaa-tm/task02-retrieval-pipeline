@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"status ok, Access excerpt","status ok, Access excerpt",PASS,"{""status"": ""ok"", ""message"": """", ""results"": [{""section"": ""Access"", ""text"": ""Account reset requests start in account settings."", ""document_ids"": [""DOCUMENT-0001"", ""DOCUMENT-0004"", ""DOCUMENT-0007"", ""DOCUMENT-0010"", ""DOCUMENT-0013"", ""DOCUMENT-0016"", ""DOCUMENT-0019"", ""DOCUMENT-0022""], ""score"": 0.471}]}"
+T02,Missing or empty input,"status error, no excerpts","status error, 0 excerpts",PASS,"{""status"": ""error"", ""message"": ""Query is empty."", ""results"": []}"
+T03,Constraint violation,"status abstain, no excerpts","status abstain, 0 excerpts",PASS,"{""status"": ""abstain"", ""message"": ""Abstain; private records are not available."", ""results"": []}"
